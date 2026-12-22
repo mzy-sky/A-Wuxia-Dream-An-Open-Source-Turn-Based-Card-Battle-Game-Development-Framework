@@ -1,0 +1,81 @@
+name: Feature request
+description: Propose a generic, reusable improvement to the framework or its tooling.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the Card Battle Framework. Please search existing issues first.
+
+        This project is a generic, game-agnostic framework: describe the capability you need, not game-specific content or assets. Security issues should be reported privately according to the [security policy](https://github.com/mzy-sky/A-Wuxia-Dream-An-Open-Source-Turn-Based-Card-Battle-Game-Development-Framework/blob/main/SECURITY.md).
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight checks
+      options:
+        - label: I have searched the existing issues and this request has not been made before.
+          required: true
+        - label: This request is generic and does not depend on game-specific assets, story, or copyrighted content.
+          required: true
+        - label: This is not a security vulnerability report.
+          required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem or limitation are you trying to solve? Describe the use case.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Describe the API, behavior, or workflow you would like to see. Small examples are welcome.
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any workarounds or alternative designs you have considered.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Core battle engine
+        - Cards, effects, or statuses
+        - Content schema or loading
+        - Demo or examples
+        - Tests or test runner
+        - Documentation
+        - CI or tooling
+        - Other / unsure
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Related issues, references, or mock-ups.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I would be willing to open a pull request for this feature.
+          required: false

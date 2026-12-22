@@ -1,0 +1,112 @@
+name: Bug report
+description: Report a reproducible bug in the framework, examples, tests, or tooling.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+
+        Please search the existing issues before submitting. For security vulnerabilities, do **not** use this form — follow the [security policy](https://github.com/mzy-sky/A-Wuxia-Dream-An-Open-Source-Turn-Based-Card-Battle-Game-Development-Framework/blob/main/SECURITY.md) and report privately.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Preflight checks
+      options:
+        - label: I have searched the existing issues and this bug has not been reported yet.
+          required: true
+        - label: I have read the documentation and understand the expected behavior.
+          required: true
+        - label: This report does not contain a security vulnerability or sensitive information.
+          required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the exact steps or commands needed to reproduce the problem.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Paste the full error message or log if possible.
+      render: shell
+    validations:
+      required: true
+
+  - type: input
+    id: godot-version
+    attributes:
+      label: Godot version
+      description: The exact output of `godot --version`.
+      placeholder: e.g. 4.8.stable.official
+    validations:
+      required: true
+
+  - type: input
+    id: commit
+    attributes:
+      label: Commit or release
+      description: The commit SHA, branch, or release tag you tested.
+      placeholder: e.g. main at 8ce9460
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: e.g. Windows 11, Ubuntu 24.04, macOS 15
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      multiple: true
+      options:
+        - Core battle engine
+        - Cards, effects, or statuses
+        - Content schema or loading
+        - Demo or examples
+        - Tests or test runner
+        - Documentation
+        - CI or tooling
+        - Other / unsure
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Logs, screenshots, related issues, or workarounds.
+    validations:
+      required: false

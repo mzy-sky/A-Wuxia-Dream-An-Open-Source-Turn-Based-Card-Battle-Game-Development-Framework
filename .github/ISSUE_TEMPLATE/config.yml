@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability report
+    url: https://github.com/mzy-sky/A-Wuxia-Dream-An-Open-Source-Turn-Based-Card-Battle-Game-Development-Framework/security/advisories/new
+    about: Report suspected vulnerabilities privately. Please do not open a public issue.
+  - name: Support and documentation
+    url: https://github.com/mzy-sky/A-Wuxia-Dream-An-Open-Source-Turn-Based-Card-Battle-Game-Development-Framework/blob/main/SUPPORT.md
+    about: Read the documentation and support guidance before opening an issue.
