@@ -7,7 +7,7 @@
 
 > English README: [README.md](README.md)
 
-> **完整游戏参考实现**：[《一个武侠梦》A Wuxia Dream](https://github.com/mzy-sky/A-Wuxia-Dream) — 同一战斗设计的完整开源 2D 像素武侠卡牌游戏（Windows / Android / Godot 4 / MIT）；[游戏 README](https://github.com/mzy-sky/A-Wuxia-Dream#readme) · [v1.1.0 发行](https://github.com/mzy-sky/A-Wuxia-Dream/releases/tag/v1.1.0)。
+> **完整游戏参考实现**：[《一个武侠梦》A Wuxia Dream](https://github.com/mzy-sky/A-Wuxia-Dream) — 同一战斗设计的完整开源 2D 像素武侠卡牌游戏（Windows / Android / Godot 4 / MIT）；[游戏 README](https://github.com/mzy-sky/A-Wuxia-Dream#readme) · [v2.0.0 发行](https://github.com/mzy-sky/A-Wuxia-Dream/releases/tag/v2.0.0)。
 
 本仓库是从一款卡牌对战游戏开发过程中抽离、重构并清理出来的**核心战斗逻辑层**，供其他开发者更低成本地制作回合制卡牌对战游戏。它**不包含**原游戏的卡牌、敌人、角色、剧情、美术、音频、UI 界面、经济/养成、存档、联网等上层内容。
 
