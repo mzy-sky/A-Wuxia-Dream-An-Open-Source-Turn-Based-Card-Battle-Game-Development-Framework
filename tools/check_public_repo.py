@@ -51,7 +51,7 @@ LOCAL_PATH_PATTERNS = [
 ]
 
 PRIVATE_IDENTIFIERS = [
-    "一个武侠梦", "wuxia-dream-2026", "wuxia-release.keystore", "release_signing",
+    "wuxia-dream-2026", "wuxia-release.keystore", "release_signing",
     "Mrma_", "DevFolder", "ma_MaZhengyi", "outlook.com",
 ]
 

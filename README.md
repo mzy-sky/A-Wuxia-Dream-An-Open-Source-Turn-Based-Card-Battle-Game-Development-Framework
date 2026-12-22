@@ -5,6 +5,8 @@
 [![CI](https://github.com/mzy-sky/A-Wuxia-Dream-An-Open-Source-Turn-Based-Card-Battle-Game-Development-Framework/actions/workflows/ci.yml/badge.svg)](https://github.com/mzy-sky/A-Wuxia-Dream-An-Open-Source-Turn-Based-Card-Battle-Game-Development-Framework/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+> **Reference game:** [A Wuxia Dream](https://github.com/mzy-sky/A-Wuxia-Dream) — the complete open-source pixel wuxia deckbuilder built on the same battle design (Windows & Android, Godot 4, MIT). See its [README](https://github.com/mzy-sky/A-Wuxia-Dream#readme) and [v1.1.0 release](https://github.com/mzy-sky/A-Wuxia-Dream/releases/tag/v1.1.0).
+
 Card Battle Framework is the reusable battle logic layer extracted from the development of a commercial-style deckbuilder, then cleaned up for other game developers. It contains **only the core rules, data schema, validation and engine services** — no game cards, enemies, heroes, story, art, audio, UI screens, economy, progression, save-profile, networking or other game-specific content.
 
 > 中文简介见 [README.zh-CN.md](README.zh-CN.md)。
@@ -184,6 +186,11 @@ The CI workflow runs import, the test suite and the demo on every push and pull 
 ## Out of scope / roadmap
 
 This v0.1.0 intentionally ships a **solid core**, not an editor. Natural next steps: a custom effect-operation registry, multi-enemy targeting, localization keys for generated log text, a replay recorder, and sample UI adapters. See [CHANGELOG.md](CHANGELOG.md) and open an issue to discuss priorities.
+
+## Ecosystem
+
+- **[A Wuxia Dream](https://github.com/mzy-sky/A-Wuxia-Dream)** — the complete game: source, original art/audio, full UI and data, plus Windows/Android releases. It is the reference implementation this framework was extracted from.
+- **Card Battle Framework** — this repository: the reusable, content-free battle core with 341 tests and docs. Both are MIT-licensed and link to each other.
 
 ## License
 

@@ -7,6 +7,8 @@
 
 > English README: [README.md](README.md)
 
+> **完整游戏参考实现**：[《一个武侠梦》A Wuxia Dream](https://github.com/mzy-sky/A-Wuxia-Dream) — 同一战斗设计的完整开源 2D 像素武侠卡牌游戏（Windows / Android / Godot 4 / MIT）；[游戏 README](https://github.com/mzy-sky/A-Wuxia-Dream#readme) · [v1.1.0 发行](https://github.com/mzy-sky/A-Wuxia-Dream/releases/tag/v1.1.0)。
+
 本仓库是从一款卡牌对战游戏开发过程中抽离、重构并清理出来的**核心战斗逻辑层**，供其他开发者更低成本地制作回合制卡牌对战游戏。它**不包含**原游戏的卡牌、敌人、角色、剧情、美术、音频、UI 界面、经济/养成、存档、联网等上层内容。
 
 ## 它解决什么
@@ -85,6 +87,11 @@ var result := engine.start_battle({
 - 启用 CodeQL（actions）、OpenSSF Scorecard、Dependabot、secret scanning / push protection、私有漏洞报告与 main 分支保护。
 - 仓库内有 `tools/check_public_repo.py` 公共仓库卫生/密钥扫描脚本，CI 运行失败即阻断。
 - 漏洞报告方式见 [SECURITY.md](SECURITY.md)，扫描与脱敏记录见 [docs/SECURITY_AUDIT.md](docs/SECURITY_AUDIT.md)。
+
+## 生态
+
+- **[《一个武侠梦》A Wuxia Dream](https://github.com/mzy-sky/A-Wuxia-Dream)** — 完整游戏：源码、原创美术/音频、完整 UI 与内容数据、Windows/Android 发行；本框架即从其战斗核心抽离。
+- **Card Battle Framework** — 本仓库：无游戏内容的可复用战斗核心，含 341 条测试与文档。两者均 MIT，互相链接。
 
 ## 许可
 
