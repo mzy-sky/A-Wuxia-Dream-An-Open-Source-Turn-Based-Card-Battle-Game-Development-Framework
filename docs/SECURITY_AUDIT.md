@@ -51,16 +51,16 @@ Manual checks also performed:
 
 The following controls are configured in GitHub repository settings (admin scope) in addition to files in this repository:
 
-- Secret scanning: **enabled**; push protection: **enabled**; non-provider pattern scanning and validity checks enabled.
-- Dependabot alerts and automated security updates: enabled; weekly GitHub Actions dependency updates configured in `.github/dependabot.yml`.
+- Secret scanning: **enabled**; push protection: **enabled**. Non-provider pattern scanning and validity checks are plan-gated and remain disabled for this personal public repository (the repository API silently ignores them); enable them from **Settings → Code security** if your account exposes those switches.
+- Dependabot alerts and automated security updates: **enabled**. Weekly GitHub Actions dependency updates are configured in `.github/dependabot.yml`; the Python tools use only the standard library, so there is no pip manifest to monitor.
 - CodeQL code scanning (actions language) workflow with read-only content permissions and pinned actions.
 - OpenSSF Scorecard workflow (scheduled + branch protection changes) with least-privilege permissions.
 - Default workflow permissions: read-only; pull-request approval permission for Actions: disabled.
 - `main` branch protection: force pushes and deletion blocked, linear history and conversation resolution required, required status check `test`, and the protection applies to administrators.
 - Private vulnerability reporting: enabled (also described in `SECURITY.md`).
-- Repository description and topics set; unused wiki enabled flag left at GitHub default unless otherwise noted in the settings check.
+- Repository description and topics set; wiki disabled; squash merging enabled; merge commits and rebase merges disabled; branches are deleted after merge.
 
-> Repository settings are not versioned here. Re-verify them through **Settings → Code security and analysis**, **Settings → Branches** and **Settings → Actions**.
+> Repository settings are not versioned here. Re-verify them through **Settings → Code security and analysis**, **Settings → Branches** and **Settings → Actions**. CodeQL default setup is left **not configured** so the pinned advanced CodeQL workflow owns the actions-language analysis.
 
 ## GitHub Actions hardening
 

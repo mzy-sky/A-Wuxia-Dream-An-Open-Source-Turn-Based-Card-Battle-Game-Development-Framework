@@ -2,6 +2,8 @@ version: 2
 
 updates:
   # Keep the GitHub Actions used by .github/workflows up to date.
+  # The Python tooling and test harness use only the standard library, so
+  # there is no pip manifest for Dependabot to monitor.
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
@@ -17,14 +19,3 @@ updates:
         update-types:
           - "minor"
           - "patch"
-
-  # Python tooling, if a pip manifest (for example requirements.txt) is added.
-  # Dependabot is a no-op while no pip manifest exists.
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "06:15"
-      timezone: "Etc/UTC"
-    open-pull-requests-limit: 5
